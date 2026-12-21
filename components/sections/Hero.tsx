@@ -134,7 +134,7 @@ max-[1023px]:hidden        "
               tracking-[-0.07em]
             "
           >
-            Nadhira
+            Nadhira<span className="sr-only"> Rismawardah</span>
           </motion.h1>
 
           {/* RISMAWARDAH */}
@@ -156,7 +156,7 @@ max-[1023px]:hidden        "
               "
             />
 
-            <span
+            <span aria-hidden="true"
               className="
                 relative z-10
                 font-condensed
@@ -578,7 +578,7 @@ max-[1023px]:hidden        "
             tracking-[-0.07em]
           "
         >
-          Nadhira
+          Nadhira<span className="sr-only"> Rismawardah</span>
         </motion.h1>
 
         {/* RISMAWARDAH */}
@@ -601,7 +601,7 @@ max-[1023px]:hidden        "
             "
           />
 
-          <span
+          <span aria-hidden="true"
             className="
               relative z-10
               whitespace-nowrap
@@ -938,7 +938,7 @@ max-[1023px]:hidden        "
             transition={{ duration: 0.8 }}
             className="font-helvetica text-[clamp(3.5rem,8vw,5.5rem)] font-normal leading-[0.8] tracking-[-0.07em]"
           >
-            Nadhira
+            Nadhira<span className="sr-only"> Rismawardah</span>
           </motion.h1>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -947,7 +947,7 @@ max-[1023px]:hidden        "
             className="relative -mt-1"
           >
             <span className="absolute inset-x-[-2%] top-[48%] z-0 h-[45%] -rotate-1 bg-[#ffe44f]" />
-            <span className="relative z-10 whitespace-nowrap font-condensed text-[clamp(2.8rem,7vw,5rem)] italic leading-none">
+            <span aria-hidden="true" className="relative z-10 whitespace-nowrap font-condensed text-[clamp(2.8rem,7vw,5rem)] italic leading-none">
               Rismawardah
             </span>
           </motion.div>
