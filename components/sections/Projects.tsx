@@ -32,10 +32,10 @@ const projects: Project[] = [
     id: "documind-id",
     title: "DocuMind ID — AI Document Assistant",
     images: [
-      "/images/projects/documind-landing.png",
-      "/images/projects/documind-dashboard.png",
-      "/images/projects/documind-document.png",
-      "/images/projects/documind-chat.png",
+      "/images/projects/documind-landing.webp",
+      "/images/projects/documind-dashboard.webp",
+      "/images/projects/documind-document.webp",
+      "/images/projects/documind-chat.webp",
     ],
     description:
       "Built an AI-powered Indonesian PDF assistant using Gemini LLM and RAG, generating context-based answers with page-level citations.",
@@ -95,11 +95,11 @@ const projects: Project[] = [
     id: "heart-prediction",
     title: "Heart Disease Prediction Website",
     images: [
-      "/images/projects/hd-dashboard.png",
-      "/images/projects/hd-detailprediksi.png",
-      "/images/projects/hd-pasien.png",
-      "/images/projects/hd-riwayatprediksi.png",
-      "/images/projects/hd-tambahprediksi.png",
+      "/images/projects/hd-dashboard.webp",
+      "/images/projects/hd-detailprediksi.webp",
+      "/images/projects/hd-pasien.webp",
+      "/images/projects/hd-riwayatprediksi.webp",
+      "/images/projects/hd-tambahprediksi.webp",
     ],
 
     description:
@@ -144,11 +144,11 @@ const projects: Project[] = [
     id: "bug-reporting",
     title: "Bug Reporting and Handling Website",
     images: [
-      "/images/projects/brh-login.png",
-      "/images/projects/brh-adm-dashboard.png",
-      "/images/projects/brh-adm-report.png",
-      "/images/projects/brh-ktp-report.png",
-      "/images/projects/brh-plp-report.png",
+      "/images/projects/brh-login.webp",
+      "/images/projects/brh-adm-dashboard.webp",
+      "/images/projects/brh-adm-report.webp",
+      "/images/projects/brh-ktp-report.webp",
+      "/images/projects/brh-plp-report.webp",
     ],
     description:
       "Developed a full-stack bug reporting system for Diskominfosan Kota Yogyakarta, implementing 7 core features across 4 user roles with Google OAuth authentication.",
@@ -189,9 +189,9 @@ const projects: Project[] = [
     id: "fish-freshness",
     title: "Chanos chanos Freshness Detection Website",
     images: [
-      "/images/projects/cc-highlyfresh.png",
-      "/images/projects/cc-fresh.png",
-      "/images/projects/cc-notfresh.png",
+      "/images/projects/cc-highlyfresh.webp",
+      "/images/projects/cc-fresh.webp",
+      "/images/projects/cc-notfresh.webp",
     ],
     description:
       "Achieved 88.12% Top-1 and 100% Top-5 accuracy with YOLOv8 for milkfish freshness detection, integrating the selected model into a FastAPI web application.",
@@ -508,7 +508,7 @@ export default function Projects() {
       id="projects"
       className="relative isolate flex min-h-screen flex-col justify-center overflow-hidden bg-cover bg-center bg-no-repeat px-4 py-8 sm:px-8 sm:py-12 lg:h-dvh lg:min-h-0 lg:px-8 lg:py-8 xl:px-12"
       style={{
-        backgroundImage: "url('/images/projects/background-projects.png')",
+        backgroundImage: "url('/images/projects/background-projects.webp')",
       }}
     >
       {/* Background overlay */}

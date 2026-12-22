@@ -25,62 +25,62 @@ const obsessions: Obsession[] = [
   {
     title: "Joy",
     subtitle: "a little appreciation for her effortless charm",
-    src: "/images/about/joy.jpg",
+    src: "/images/about/joy.webp",
     description:
       "a fan of her bright energy, timeless visuals, and the kind of presence that makes every appearance memorable.",
   },
   {
     title: "Movies",
     subtitle: "plot twists over predictable endings",
-    src: "/images/about/movie.jpg",
+    src: "/images/about/movie.webp",
     description:
       "thrillers, mysteries, and dystopian stories are my favorites. i love films that keep me guessing and leave me thinking long after the credits roll.",
   },
   {
     title: "Doja Cat",
     subtitle: "genre-bending music on repeat",
-    src: "/images/about/doja-cat.jpg",
+    src: "/images/about/doja-cat.webp",
     description:
       "her music keeps my playlists unpredictable. from catchy hooks to bold production, there's always something interesting to listen to.",
   },
   {
     title: "TREASURE",
     subtitle: "good music, better company",
-    src: "/images/about/treasure.jpg",
+    src: "/images/about/treasure.webp",
     description:
       "their music and treasure map episodes are my go-to comfort watch. a little reminder that entertainment can make an ordinary day better.",
   },
   {
     title: "Painting",
     subtitle: "my favorite way to slow down",
-    src: "/images/about/painting.jpg",
+    src: "/images/about/painting.webp",
     description:
       "painting gives me room to experiment, make a mess, and enjoy the process without needing every result to be perfect.",
   },
   {
     title: "The Sims",
     subtitle: "building little worlds, one sim at a time",
-    src: "/images/about/sims.jpg",
+    src: "/images/about/sims.webp",
     description:
       "from designing houses to creating chaotic storylines, i love the freedom to build worlds and tell stories my own way.",
   },
   {
     title: "Tiramisu",
     subtitle: "my weakness has layers",
-    src: "/images/about/tiramisu.jpg",
+    src: "/images/about/tiramisu.webp",
     description:
       "coffee, cocoa, and creamy layers. some things don't need a complicated explanation to be a favorite.",
   },
   {
     title: "Studio Ghibli",
     subtitle: "somewhere magical",
-    src: "/images/about/ghibli.jpg",
+    src: "/images/about/ghibli.webp",
     description:
       "i love the quiet details, imaginative worlds, and gentle yet meaningful stories that make these films feel comforting and thought-provoking.",
   },
 ];
 
-const portrait = "/images/about/me.jpg";
+const portrait = "/images/about/me.webp";
 
 export default function About() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -122,7 +122,7 @@ export default function About() {
       id="about"
       className="relative isolate min-h-screen overflow-x-clip bg-cover bg-center px-5 py-10 sm:px-8 sm:py-12 md:h-dvh md:min-h-0 md:overflow-hidden md:px-6 md:py-5 lg:h-dvh lg:min-h-0 lg:overflow-hidden lg:px-6 lg:py-6 xl:px-10"
       style={{
-        backgroundImage: "url('/images/about/background-about.png')",
+        backgroundImage: "url('/images/about/background-about.webp')",
       }}
     >
       <div className="absolute inset-0 -z-10 bg-pink-950/10" />

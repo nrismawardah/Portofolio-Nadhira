@@ -33,22 +33,22 @@ type ExperienceFolder = {
 
 const educationPhotos: GalleryPhoto[] = [
   {
-    src: "/images/experience/graduate1.JPEG",
+    src: "/images/experience/graduate1.webp",
     alt: "Graduation day",
     filename: "graduate.png",
   },
   {
-    src: "/images/experience/sidang.jpeg",
+    src: "/images/experience/sidang.webp",
     alt: "Academic presentation",
     filename: "sidang.jpg",
   },
   {
-    src: "/images/experience/umy.jpg",
+    src: "/images/experience/umy.webp",
     alt: "UMY campus",
     filename: "umy.jpg",
   },
   {
-    src: "/images/experience/capstone.jpeg",
+    src: "/images/experience/capstone.webp",
     alt: "Capstone memories",
     filename: "capstone.jpg",
   },
@@ -61,21 +61,21 @@ const educationFolders: ExperienceFolder[] = [
     year: "2022–2024",
     photos: [
       {
-        src: "/images/experience/kmti.jpeg",
+        src: "/images/experience/kmti.webp",
         alt: "KMTI",
         title: "KMTI",
         description:
           "KMTI is the student organization for Information Technology students at UMY, providing a platform to develop skills, collaborate with peers, and contribute to the student community through organizational programs.",
       },
       {
-        src: "/images/experience/kmti1.jpeg",
+        src: "/images/experience/kmti1.webp",
         alt: "KMTI",
         title: "KMTI",
         description:
           "As a member of the Arts, Culture, and Sports (SBO) division in 2022–2023, I took responsibility for one of the division's work programs, contributing to its planning and execution to support the division's annual activities.",
       },
       {
-        src: "/images/experience/kmti3.jpeg",
+        src: "/images/experience/kmti3.webp",
         alt: "KMTI",
         title: "KMTI",
         description:
@@ -89,21 +89,21 @@ const educationFolders: ExperienceFolder[] = [
     year: "2023",
     photos: [
       {
-        src: "/images/experience/mataf.jpeg",
+        src: "/images/experience/mataf.webp",
         alt: "MATAF",
         title: "MATAF",
         description:
           "MATAF (Masa Ta'aruf) is a student orientation program introducing new students to campus life, academic culture, and their student community. In 2023, I served on the organizing committees at both the Faculty of Engineering and Information Technology levels.",
       },
       {
-        src: "/images/experience/mataf1.jpeg",
+        src: "/images/experience/mataf1.webp",
         alt: "MATAF",
         title: "MATAF",
         description:
           "As a faculty-level group mentor, I guided new students throughout the orientation program, helping them follow activities, understand program instructions, and adjust to the university environment.",
       },
       {
-        src: "/images/experience/mataf3.jpeg",
+        src: "/images/experience/mataf3.webp",
         alt: "MATAF",
         title: "MATAF",
         description:
@@ -117,7 +117,7 @@ const educationFolders: ExperienceFolder[] = [
     year: "2024",
     photos: [
       {
-        src: "/images/experience/it-specta.jpeg",
+        src: "/images/experience/it-specta.webp",
         alt: "IT-Specta",
         title: "IT-Specta",
         description:
@@ -131,21 +131,21 @@ const educationFolders: ExperienceFolder[] = [
     year: "2023",
     photos: [
       {
-        src: "/images/experience/portek.png",
+        src: "/images/experience/portek.webp",
         alt: "PORTEK",
         title: "PORTEK",
         description:
           "PORTEK is an annual sports competition organized by BEM KMFT UMY. In 2023, I joined the First Aid (P3K) division, supporting event safety by assisting participants who needed medical attention and helping the committee respond to health-related incidents.",
       },
       {
-        src: "/images/experience/portek1.jpeg",
+        src: "/images/experience/portek1.webp",
         alt: "PORTEK",
         title: "PORTEK",
         description:
           "As part of the First Aid (P3K) team, I helped monitor participants' well-being and provided initial assistance to those experiencing health issues during the competition.",
       },
       {
-        src: "/images/experience/portek2.jpeg",
+        src: "/images/experience/portek2.webp",
         alt: "PORTEK",
         title: "PORTEK",
         description:
@@ -360,12 +360,12 @@ function ExperienceNotes() {
         <p className="font-bold">To be continued...</p>
       </div>
       <FloatingSticker
-        src="/stickers/laptop.png"
+        src="/stickers/laptop.webp"
         className="-left-3 top-[65%] z-10 -rotate-12 w-8 lg:-left-[5%] sm:w-[50px] md:w-[40px] md:-left-[3%]"
         delay={0.2}
       />
       <FloatingSticker
-        src="/stickers/star.png"
+        src="/stickers/star.webp"
         className="bottom-5 -right-4 rotate-12 z-20 w-7 lg:bottom-[10%] lg:-right-[7%] sm:w-[50px] md:w-[40px] md:-right-[3%]"
         delay={0.2}
       />
@@ -598,7 +598,7 @@ export default function Experience() {
       id="experience"
       className="relative isolate overflow-x-clip bg-cover bg-center px-5 py-10 sm:px-8 sm:py-12 lg:overflow-visible lg:px-8 lg:py-0 xl:px-12"
       style={{
-        backgroundImage: "url('/images/experience/background.png')",
+        backgroundImage: "url('/images/experience/background.webp')",
       }}
     >
       <div className="absolute inset-0 -z-10 bg-sky-300/10" />
@@ -631,7 +631,7 @@ export default function Experience() {
               className="absolute left-[27%] top-[42%] z-10 w-[58%] rotate-[2deg] sm:top-[43%] lg:w-[55%]"
             >
               <SmallPhotoFrame
-                src="/images/experience/capstone.jpeg"
+                src="/images/experience/capstone.webp"
                 alt="University capstone memories"
                 filename="capstone.jpg"
                 onClick={() => setActivePhotoIndex(3)}
@@ -647,7 +647,7 @@ export default function Experience() {
               className="absolute left-[2%] top-[3%] z-20 w-[60%] -rotate-[2deg] lg:w-[57%]"
             >
               <SmallPhotoFrame
-                src="/images/experience/umy.jpg"
+                src="/images/experience/umy.webp"
                 alt="UMY campus"
                 filename="umy.jpg"
                 onClick={() => setActivePhotoIndex(2)}
@@ -655,7 +655,7 @@ export default function Experience() {
             </motion.div>
 
             <FloatingSticker
-              src="/stickers/sparkles.png"
+              src="/stickers/sparkles.webp"
               className="left-[0%] top-[73%] rotate-15 z-30 w-10 sm:w-10"
               delay={0.2}
             />
@@ -669,13 +669,13 @@ export default function Experience() {
             className="relative col-start-2 row-start-1 mx-auto w-full max-w-[420px] md:col-span-6 md:col-start-7 md:row-start-1 md:max-w-[320px] lg:col-span-4 lg:row-auto lg:max-w-none"
           >
             <FloatingSticker
-              src="/stickers/love-you-gesture.png"
+              src="/stickers/love-you-gesture.webp"
               className="-left-3 -top-4 z-20 w-8 rotate-12 sm:left-1 sm:-top-1 sm:w-12 md:-left-5"
             />
 
             <div className="relative mx-auto aspect-[1080/1305] w-full sm:top-5 md:top-0 lg:max-w-[90%]">
               <Image
-                src="/images/experience/chat-education.png"
+                src="/images/experience/chat-education.webp"
                 alt="A conversation about graduation and paper acceptance"
                 fill
                 sizes="(max-width: 1024px) 90vw, 32vw"
@@ -695,7 +695,7 @@ export default function Experience() {
               className="absolute left-[3%] top-7 z-10 w-[73%] rotate-[-1deg] sm:w-[60%] lg:top-[-20%]"
             >
               <PhotoFrame
-                src="/images/experience/graduate1.JPEG"
+                src="/images/experience/graduate1.webp"
                 alt="Graduation day"
                 filename="graduate.png"
                 width="100%"
@@ -712,7 +712,7 @@ export default function Experience() {
               className="absolute right-[0%] top-[38%] z-30 w-[43%] rotate-[2deg] lg:top-[10%] lg:right-[10%] sm:w-[35%] md:top-[40%]"
             >
               <SmallPhotoFrame
-                src="/images/experience/sidang.jpeg"
+                src="/images/experience/sidang.webp"
                 alt="Academic presentation"
                 filename="sidang.jpg"
                 onClick={() => setActivePhotoIndex(1)}
@@ -720,19 +720,19 @@ export default function Experience() {
             </motion.div>
 
             <FloatingSticker
-              src="/stickers/woman-student.png"
+              src="/stickers/woman-student.webp"
               className="right-[14%] top-[9%] z-30 w-9 rotate-12 sm:right-30 sm:-top-23 sm:w-14 md:right-[30%] md:top-[5%] md:w-12 lg:right-30 lg:-top-23 lg:w-14"
               delay={0.1}
             />
 
             <FloatingSticker
-              src="/stickers/sparkles.png"
+              src="/stickers/sparkles.webp"
               className="right-[3%] top-[24%] z-30 w-6 -rotate-12 sm:w-9 md:right-[18%] md:top-[22%] md:w-8 lg:right-[18%] lg:top-[-12%] lg:w-9"
               delay={0.3}
             />
 
             <FloatingSticker
-              src="/stickers/star.png"
+              src="/stickers/star.webp"
               className="-right-[70%] bottom-[45%] z-30 w-8 rotate-12 sm:w-10 md:right-[-60%] md:bottom-[25%] md:w-8 lg:right-[65%] lg:bottom-[23%] lg:w-10"
               delay={0.3}
             />
@@ -842,7 +842,7 @@ export default function Experience() {
               whileTap={{ scale: 0.98 }}
             >
               <Image
-                src="/stickers/paperclip.png"
+                src="/stickers/paperclip.webp"
                 alt=""
                 width={44}
                 height={44}
@@ -852,7 +852,7 @@ export default function Experience() {
 
               <div className="relative aspect-[4/3] overflow-hidden border-[3px] border-emerald-500 bg-white/50 shadow-md transition-shadow duration-300 group-hover:shadow-xl sm:border-[5px]">
                 <Image
-                  src="/images/experience/internship-certificate.png"
+                  src="/images/experience/internship-certificate.webp"
                   alt="Internship certificate"
                   fill
                   sizes="(max-width: 1024px) 70vw, 22vw"
@@ -875,7 +875,7 @@ export default function Experience() {
               whileTap={{ scale: 0.98 }}
             >
               <Image
-                src="/stickers/paperclip.png"
+                src="/stickers/paperclip.webp"
                 alt=""
                 width={44}
                 height={44}
@@ -894,7 +894,7 @@ export default function Experience() {
             {/* Decorative sticker */}
             <div className="pointer-events-none absolute -right-2 -top-4 z-20 hidden lg:block">
               <FloatingSticker
-                src="/stickers/sparkles.png"
+                src="/stickers/sparkles.webp"
                 className="w-10 -rotate-12"
                 delay={0.2}
               />
@@ -934,7 +934,7 @@ export default function Experience() {
         {showCertificate && (
           <CertificateLightbox
             key="certificate-lightbox"
-            src="/images/experience/internship-certificate.png"
+            src="/images/experience/internship-certificate.webp"
             onClose={() => setShowCertificate(false)}
           />
         )}

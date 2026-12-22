@@ -13,32 +13,32 @@ import GalleryLightbox, {
 export default function Hero() {
   const photos: GalleryPhoto[] = [
     {
-      src: "/images/hero/graduate.jpeg",
+      src: "/images/hero/graduate.webp",
       alt: "Nadhira Rismawardah at graduation",
       filename: "graduate.png",
     },
     {
-      src: "/images/hero/me (2).jpeg",
+      src: "/images/hero/me (2).webp",
       alt: "Portrait of Nadhira Rismawardah",
       filename: "me.png",
     },
     {
-      src: "/images/hero/coffee+laptop.PNG",
+      src: "/images/hero/coffee+laptop.webp",
       alt: "Coffee and laptop",
       filename: "coffee+laptop.png",
     },
     {
-      src: "/images/hero/painting.PNG",
+      src: "/images/hero/painting.webp",
       alt: "Painting",
       filename: "painting.jpg",
     },
     {
-      src: "/images/hero/jogja.jpg",
+      src: "/images/hero/jogja.webp",
       alt: "Yogyakarta",
       filename: "jogja.jpg",
     },
     {
-      src: "/images/hero/hometown (2).jpg",
+      src: "/images/hero/hometown (2).webp",
       alt: "Hometown",
       filename: "hometown.jpg",
     },
@@ -63,7 +63,7 @@ export default function Hero() {
         bg-cover bg-center
       "
       style={{
-        backgroundImage: "url('/images/hero/background-hero.png')",
+        backgroundImage: "url('/images/hero/background-hero.webp')",
       }}
     >
       {/* =====================================================
@@ -81,7 +81,7 @@ export default function Hero() {
 max-[1023px]:hidden        "
       >
         <PhotoFrame
-          src="/images/hero/graduate.jpeg"
+          src="/images/hero/graduate.webp"
           alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="clamp(200px, 19vw, 290px)"
@@ -101,7 +101,7 @@ max-[1023px]:hidden        "
         "
       >
         <PhotoFrame
-          src="/images/hero/me (2).jpeg"
+          src="/images/hero/me (2).webp"
           alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="clamp(180px, 16vw, 245px)"
@@ -230,7 +230,7 @@ max-[1023px]:hidden        "
         "
       >
         <PhotoFrame
-          src="/images/hero/coffee+laptop.PNG"
+          src="/images/hero/coffee+laptop.webp"
           alt="Coffee and laptop"
           filename="coffee+laptop.png"
           width="clamp(220px, 20vw, 300px)"
@@ -254,7 +254,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/painting.PNG"
+            src="/images/hero/painting.webp"
             alt="Painting"
             filename="painting.jpg"
             onClick={() => setActivePhotoIndex(3)}
@@ -278,7 +278,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/jogja.jpg"
+            src="/images/hero/jogja.webp"
             alt="Yogyakarta"
             filename="jogja.jpg"
             onClick={() => setActivePhotoIndex(4)}
@@ -302,7 +302,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/hometown (2).jpg"
+            src="/images/hero/hometown (2).webp"
             alt="Hometown"
             filename="hometown.jpg"
             onClick={() => setActivePhotoIndex(5)}
@@ -333,7 +333,7 @@ max-[1023px]:hidden        "
         className="absolute left-[23%] top-[28%] z-50 w-[65px] rotate-[-8deg] max-[1023px]:hidden"
       >
         <Image
-          src="/stickers/headphone.png"
+          src="/stickers/headphone.webp"
           alt=""
           aria-hidden="true"
           width={150}
@@ -370,7 +370,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/eyes.png"
+          src="/stickers/eyes.webp"
           alt=""
           aria-hidden="true"
           width={150}
@@ -408,7 +408,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/sparkles.png"
+          src="/stickers/sparkles.webp"
           alt=""
           aria-hidden="true"
           width={120}
@@ -444,7 +444,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/star.png"
+          src="/stickers/star.webp"
           alt=""
           width={120}
           height={120}
@@ -483,7 +483,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/laptop.png"
+          src="/stickers/laptop.webp"
           alt=""
           width={150}
           height={150}
@@ -515,7 +515,7 @@ max-[1023px]:hidden        "
 "
       >
         <PhotoFrame
-          src="/images/hero/graduate.jpeg"
+          src="/images/hero/graduate.webp"
           alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="100%"
@@ -543,7 +543,7 @@ max-[1023px]:hidden        "
         "
       >
         <PhotoFrame
-          src="/images/hero/me (2).jpeg"
+          src="/images/hero/me (2).webp"
           alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="100%"
@@ -692,7 +692,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/headphone.png"
+          src="/stickers/headphone.webp"
           alt=""
           width={100}
           height={100}
@@ -715,7 +715,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/eyes.png"
+          src="/stickers/eyes.webp"
           alt=""
           width={100}
           height={100}
@@ -744,7 +744,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/sparkles.png"
+          src="/stickers/sparkles.webp"
           alt=""
           width={80}
           height={80}
@@ -767,7 +767,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/star.png"
+          src="/stickers/star.webp"
           alt=""
           width={80}
           height={80}
@@ -800,7 +800,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/painting.PNG"
+            src="/images/hero/painting.webp"
             alt="Painting"
             filename="painting.jpg"
             onClick={() => setActivePhotoIndex(3)}
@@ -818,7 +818,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/jogja.jpg"
+            src="/images/hero/jogja.webp"
             alt="Yogyakarta"
             filename="jogja.jpg"
             onClick={() => setActivePhotoIndex(4)}
@@ -836,7 +836,7 @@ max-[1023px]:hidden        "
           "
         >
           <SmallPhotoFrame
-            src="/images/hero/hometown (2).jpg"
+            src="/images/hero/hometown (2).webp"
             alt="Hometown"
             filename="hometown.jpg"
             onClick={() => setActivePhotoIndex(5)}
@@ -863,7 +863,7 @@ max-[1023px]:hidden        "
         "
       >
         <PhotoFrame
-          src="/images/hero/coffee+laptop.PNG"
+          src="/images/hero/coffee+laptop.webp"
           alt="Coffee and laptop"
           filename="coffee+laptop.png"
           width="100%"
@@ -886,7 +886,7 @@ max-[1023px]:hidden        "
         "
       >
         <Image
-          src="/stickers/laptop.png"
+          src="/stickers/laptop.webp"
           alt=""
           width={80}
           height={80}
@@ -906,7 +906,7 @@ max-[1023px]:hidden        "
         className="absolute left-[8%] top-[17%] z-20 hidden min-[768px]:block min-[1024px]:hidden"
       >
         <PhotoFrame
-          src="/images/hero/graduate.jpeg"
+          src="/images/hero/graduate.webp"
           alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="clamp(140px, 23vw, 210px)"
@@ -923,7 +923,7 @@ max-[1023px]:hidden        "
         className="absolute right-[12%] top-[22%] z-20 hidden min-[768px]:block min-[1024px]:hidden"
       >
         <PhotoFrame
-          src="/images/hero/me (2).jpeg"
+          src="/images/hero/me (2).webp"
           alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="clamp(125px, 19vw, 185px)"
@@ -989,7 +989,7 @@ max-[1023px]:hidden        "
         className="absolute bottom-[15%] right-[7%] z-20 hidden min-[768px]:block min-[1024px]:hidden"
       >
         <PhotoFrame
-          src="/images/hero/coffee+laptop.PNG"
+          src="/images/hero/coffee+laptop.webp"
           alt="Coffee and laptop"
           filename="coffee+laptop.png"
           width="clamp(155px, 24vw, 220px)"
@@ -1000,7 +1000,7 @@ max-[1023px]:hidden        "
       {/* TABLET — PAINTING */}
       <div className="absolute bottom-[15%] left-[12%] z-10 hidden w-[95px] rotate-[-5deg] min-[768px]:block min-[1024px]:hidden">
         <SmallPhotoFrame
-          src="/images/hero/painting.PNG"
+          src="/images/hero/painting.webp"
           alt="Painting"
           filename="painting.jpg"
           onClick={() => setActivePhotoIndex(3)}
@@ -1010,7 +1010,7 @@ max-[1023px]:hidden        "
       {/* TABLET — JOGJA */}
       <div className="absolute bottom-[10%] left-[22%] z-10 hidden w-[90px] rotate-[3deg] min-[768px]:block min-[1024px]:hidden">
         <SmallPhotoFrame
-          src="/images/hero/jogja.jpg"
+          src="/images/hero/jogja.webp"
           alt="Yogyakarta"
           filename="jogja.jpg"
           onClick={() => setActivePhotoIndex(4)}
@@ -1020,7 +1020,7 @@ max-[1023px]:hidden        "
       {/* TABLET — HOMETOWN */}
       <div className="absolute bottom-[22%] left-[29%] z-10 hidden w-[90px] rotate-[1deg] min-[768px]:block min-[1024px]:hidden">
         <SmallPhotoFrame
-          src="/images/hero/hometown (2).jpg"
+          src="/images/hero/hometown (2).webp"
           alt="Hometown"
           filename="hometown.jpg"
           onClick={() => setActivePhotoIndex(5)}
@@ -1034,7 +1034,7 @@ max-[1023px]:hidden        "
         className="absolute left-[28%] top-[28%] z-30 hidden w-[45px] rotate-[-8deg] min-[768px]:block min-[1024px]:hidden"
       >
         <Image
-          src="/stickers/headphone.png"
+          src="/stickers/headphone.webp"
           alt=""
           aria-hidden="true"
           width={100}
@@ -1046,7 +1046,7 @@ max-[1023px]:hidden        "
       {/* TABLET — EYES */}
       <div className="absolute right-[8%] top-[25%] z-30 hidden w-[45px] rotate-[-8deg] min-[768px]:block min-[1024px]:hidden">
         <Image
-          src="/stickers/eyes.png"
+          src="/stickers/eyes.webp"
           alt=""
           aria-hidden="true"
           width={100}
@@ -1062,7 +1062,7 @@ max-[1023px]:hidden        "
         className="absolute right-[33%] top-[20%] z-30 hidden w-[38px] min-[768px]:block min-[1024px]:hidden"
       >
         <Image
-          src="/stickers/sparkles.png"
+          src="/stickers/sparkles.webp"
           alt=""
           aria-hidden="true"
           width={100}
@@ -1074,7 +1074,7 @@ max-[1023px]:hidden        "
       {/* TABLET — STAR */}
       <div className="absolute bottom-[27%] left-[8%] z-20 hidden w-[38px] rotate-[-8deg] min-[768px]:block min-[1024px]:hidden">
         <Image
-          src="/stickers/star.png"
+          src="/stickers/star.webp"
           alt=""
           aria-hidden="true"
           width={100}
@@ -1090,7 +1090,7 @@ max-[1023px]:hidden        "
         className="absolute bottom-[15%] right-[28%] z-20 hidden w-[45px] rotate-[-10deg] min-[768px]:block min-[1024px]:hidden"
       >
         <Image
-          src="/stickers/laptop.png"
+          src="/stickers/laptop.webp"
           alt=""
           aria-hidden="true"
           width={100}

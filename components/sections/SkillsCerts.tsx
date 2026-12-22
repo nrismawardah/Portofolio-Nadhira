@@ -25,32 +25,32 @@ const skillRacks: Skill[][] = [
   ],
   [
     { name: "Scikit-learn", image: "/images/skills/scikit-learn.webp" },
-    { name: "Pandas", image: "/images/skills/pandas.png" },
+    { name: "Pandas", image: "/images/skills/pandas.webp" },
     { name: "NumPy", image: "/images/skills/numpy.svg" },
-    { name: "TensorFlow", image: "/images/skills/tensor-flow.png" },
-    { name: "Keras", image: "/images/skills/keras.png" },
+    { name: "TensorFlow", image: "/images/skills/tensor-flow.webp" },
+    { name: "Keras", image: "/images/skills/keras.webp" },
   ],
   [
     { name: "Excel", image: "/images/skills/excel.webp" },
-    { name: "Google Colab", image: "/images/skills/colab.png" },
-    { name: "MATLAB", image: "/images/skills/matlab.png" },
-    { name: "Matplotlib", image: "/images/skills/matplotlib.png" },
-    { name: "Seaborn", image: "/images/skills/seaborn.png" },
+    { name: "Google Colab", image: "/images/skills/colab.webp" },
+    { name: "MATLAB", image: "/images/skills/matlab.webp" },
+    { name: "Matplotlib", image: "/images/skills/matplotlib.webp" },
+    { name: "Seaborn", image: "/images/skills/seaborn.webp" },
   ],
   [
-    { name: "Next.js", image: "/images/skills/nextjs.png" },
+    { name: "Next.js", image: "/images/skills/nextjs.webp" },
     { name: "React", image: "/images/skills/react.webp" },
-    { name: "FastAPI", image: "/images/skills/fastapi.png" },
+    { name: "FastAPI", image: "/images/skills/fastapi.webp" },
     { name: "Laravel", image: "/images/skills/laravel.webp" },
     { name: "MySQL", image: "/images/skills/mysql.webp" },
-    { name: "Tailwind CSS", image: "/images/skills/tailwind.png" },
+    { name: "Tailwind CSS", image: "/images/skills/tailwind.webp" },
   ],
   [
-    { name: "Git", image: "/images/skills/git.png" },
+    { name: "Git", image: "/images/skills/git.webp" },
     { name: "GitHub", image: "/images/skills/github.svg" },
-    { name: "Docker", image: "/images/skills/docker.png" },
-    { name: "VS Code", image: "/images/skills/vscode.png" },
-    { name: "Figma", image: "/images/skills/figma.png" },
+    { name: "Docker", image: "/images/skills/docker.webp" },
+    { name: "VS Code", image: "/images/skills/vscode.webp" },
+    { name: "Figma", image: "/images/skills/figma.webp" },
   ],
 ];
 
@@ -144,12 +144,12 @@ const certifications = [
   {
     id: "associate-data-scientist",
     title: "Associate Data Scientist",
-    image: "/images/certifications/associate-data-scientist.png",
+    image: "/images/certifications/associate-data-scientist.webp",
     issuer: "Badan Nasional Sertifikasi Profesi",
     period: "March 2026 – March 2029",
     skills: ["Python", "Pandas", "NumPy", "Scikit-learn"],
     rotation: -0.4,
-    sticker: "/stickers/star.png",
+    sticker: "/stickers/star.webp",
     stickerClass:
       "right-[-24px] bottom-[18%] w-[44px] sm:right-[-23px] sm:w-[45px]",
     stickerRotation: -8,
@@ -157,12 +157,12 @@ const certifications = [
   {
     id: "it-specialist-ai",
     title: "IT Specialist - Artificial Intelligence",
-    image: "/images/certifications/it-specialist-ai.png",
+    image: "/images/certifications/it-specialist-ai.webp",
     issuer: "Certiport by Pearson VUE",
     period: "June 2026 – June 2031",
     skills: ["AI", "ML", "Computer Vision", "Neural Networks"],
     rotation: 0.4,
-    sticker: "/stickers/star-struck.png",
+    sticker: "/stickers/star-struck.webp",
     stickerClass:
       "right-[-10px] top-[-28px] w-[46px] sm:right-[-18px] sm:top-[-20px] sm:w-[45px]",
     stickerRotation: 8,
@@ -274,7 +274,7 @@ function CertificationsSection() {
           className="pointer-events-auto absolute left-[3%] top-3 z-30 w-7 cursor-pointer sm:left-[4%] sm:top-6 sm:w-12"
         >
           <Image
-            src="/stickers/sparkles.png"
+            src="/stickers/sparkles.webp"
             alt=""
             aria-hidden="true"
             width={100}
@@ -420,7 +420,7 @@ function CertificationsSection() {
           className="relative ml-auto mt-2 w-full max-w-[280px] sm:mt-3 sm:max-w-[320px] md:mr-[-2%] md:w-[60%]"
         >
           <Image
-            src="/images/certifications/messages-notification.png"
+            src="/images/certifications/messages-notification.webp"
             alt="Messages notification: Nadhira — More to come!"
             width={880}
             height={250}
