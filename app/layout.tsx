@@ -28,23 +28,42 @@ export const metadata: Metadata = {
   },
 };
 
-const profile = {
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  url: siteUrl,
-  name: title,
-  mainEntity: {
-    "@type": "Person",
-    name,
-    url: siteUrl,
-    image: portrait,
-    homeLocation: { "@type": "City", name: "Yogyakarta, Indonesia" },
-    knowsAbout: ["Data Science", "Artificial Intelligence", "Web Development"],
-    sameAs: [
-      "https://linkedin.com/in/nrismawardah",
-      "https://github.com/nrismawardah",
-    ],
-  },
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": siteUrl + "#website",
+      url: siteUrl,
+      name,
+      description,
+      inLanguage: "en",
+      author: { "@id": siteUrl + "#person" },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": siteUrl + "#profile",
+      url: siteUrl,
+      name: title,
+      description,
+      inLanguage: "en",
+      isPartOf: { "@id": siteUrl + "#website" },
+      mainEntity: { "@id": siteUrl + "#person" },
+    },
+    {
+      "@id": siteUrl + "#person",
+      "@type": "Person",
+      name,
+      url: siteUrl,
+      image: portrait,
+      homeLocation: { "@type": "City", name: "Yogyakarta, Indonesia" },
+      knowsAbout: ["Data Science", "Artificial Intelligence", "Web Development"],
+      sameAs: [
+        "https://linkedin.com/in/nrismawardah",
+        "https://github.com/nrismawardah",
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -59,7 +78,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(profile).replace(/</g, "\\u003c"),
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
           }}
         />
       </body>

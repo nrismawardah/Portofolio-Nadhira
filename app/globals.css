@@ -100,7 +100,7 @@ textarea {
   font-family: inherit;
 }
 
-a {
+a:where(:not(nav a)) {
   color: inherit;
   text-decoration: none;
 }

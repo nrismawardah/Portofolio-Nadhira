@@ -14,12 +14,12 @@ export default function Hero() {
   const photos: GalleryPhoto[] = [
     {
       src: "/images/hero/graduate.jpeg",
-      alt: "Nadhira at graduation",
+      alt: "Nadhira Rismawardah at graduation",
       filename: "graduate.png",
     },
     {
       src: "/images/hero/me (2).jpeg",
-      alt: "Nadhira",
+      alt: "Portrait of Nadhira Rismawardah",
       filename: "me.png",
     },
     {
@@ -82,7 +82,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/graduate.jpeg"
-          alt="Nadhira at graduation"
+          alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="clamp(200px, 19vw, 290px)"
           priority
@@ -102,7 +102,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/me (2).jpeg"
-          alt="Nadhira"
+          alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="clamp(180px, 16vw, 245px)"
           priority
@@ -122,52 +122,54 @@ max-[1023px]:hidden        "
       >
         <div className="mt-[5%] flex w-full max-w-[900px] flex-col items-center text-center">
           {/* NADHIRA */}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="
-              font-helvetica
-              text-[clamp(3.5rem,8vw,8.5rem)]
-              font-normal
-              leading-[0.8]
-              tracking-[-0.07em]
-            "
-          >
-            Nadhira<span className="sr-only"> Rismawardah</span>
-          </motion.h1>
-
-          {/* RISMAWARDAH */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-            className="relative -mt-1"
-          >
-            <span
+          <h1 className="contents">
+            <motion.span
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
               className="
-                absolute
-                inset-x-[-2%]
-                top-[48%]
-                z-0
-                h-[45%]
-                -rotate-1
-                bg-[#ffe44f]
-              "
-            />
-
-            <span aria-hidden="true"
-              className="
-                relative z-10
-                font-condensed
-                text-[clamp(3rem,7.5vw,8rem)]
-                italic
-                leading-none
+                block font-helvetica
+                text-[clamp(3.5rem,8vw,8.5rem)]
+                font-normal
+                leading-[0.8]
+                tracking-[-0.07em]
               "
             >
-              Rismawardah
-            </span>
-          </motion.div>
+              Nadhira
+            </motion.span>{" "}
+
+            {/* RISMAWARDAH */}
+            <motion.span
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              className="relative -mt-1"
+            >
+              <span
+                className="
+                  absolute
+                  inset-x-[-2%]
+                  top-[48%]
+                  z-0
+                  h-[45%]
+                  -rotate-1
+                  bg-[#ffe44f]
+                "
+              />
+
+              <span
+                className="
+                  relative z-10
+                  font-condensed
+                  text-[clamp(3rem,7.5vw,8rem)]
+                  italic
+                  leading-none
+                "
+              >
+                Rismawardah
+              </span>
+            </motion.span>
+          </h1>
 
           {/* INTRO */}
           <motion.p
@@ -514,7 +516,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/graduate.jpeg"
-          alt="Nadhira at graduation"
+          alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="100%"
           priority
@@ -542,7 +544,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/me (2).jpeg"
-          alt="Nadhira"
+          alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="100%"
           priority
@@ -566,54 +568,56 @@ max-[1023px]:hidden        "
         "
       >
         {/* NADHIRA */}
-        <motion.h1
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          className="
-            font-helvetica
-            text-[clamp(3.2rem,16vw,5rem)]
-            font-normal
-            leading-[0.82]
-            tracking-[-0.07em]
-          "
-        >
-          Nadhira<span className="sr-only"> Rismawardah</span>
-        </motion.h1>
-
-        {/* RISMAWARDAH */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.1 }}
-          className="relative mt-1 inline-block"
-        >
-          <span
+        <h1 className="contents">
+          <motion.span
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
             className="
-              absolute
-              left-[-3%]
-              right-[-3%]
-              top-[48%]
-              z-0
-              h-[45%]
-              -rotate-1
-              bg-[#ffe44f]
-            "
-          />
-
-          <span aria-hidden="true"
-            className="
-              relative z-10
-              whitespace-nowrap
-              font-condensed
-              text-[clamp(2.7rem,13vw,4.4rem)]
-              italic
-              leading-none
+              block font-helvetica
+              text-[clamp(3.2rem,16vw,5rem)]
+              font-normal
+              leading-[0.82]
+              tracking-[-0.07em]
             "
           >
-            Rismawardah
-          </span>
-        </motion.div>
+            Nadhira
+          </motion.span>{" "}
+
+          {/* RISMAWARDAH */}
+          <motion.span
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.1 }}
+            className="relative mt-1 inline-block"
+          >
+            <span
+              className="
+                absolute
+                left-[-3%]
+                right-[-3%]
+                top-[48%]
+                z-0
+                h-[45%]
+                -rotate-1
+                bg-[#ffe44f]
+              "
+            />
+
+            <span
+              className="
+                relative z-10
+                whitespace-nowrap
+                font-condensed
+                text-[clamp(2.7rem,13vw,4.4rem)]
+                italic
+                leading-none
+              "
+            >
+              Rismawardah
+            </span>
+          </motion.span>
+        </h1>
       </div>
 
       {/* -----------------------------------------------------
@@ -903,7 +907,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/graduate.jpeg"
-          alt="Nadhira at graduation"
+          alt="Nadhira Rismawardah at graduation"
           filename="graduate.png"
           width="clamp(140px, 23vw, 210px)"
           priority
@@ -920,7 +924,7 @@ max-[1023px]:hidden        "
       >
         <PhotoFrame
           src="/images/hero/me (2).jpeg"
-          alt="Nadhira"
+          alt="Portrait of Nadhira Rismawardah"
           filename="me.png"
           width="clamp(125px, 19vw, 185px)"
           priority
@@ -932,25 +936,27 @@ max-[1023px]:hidden        "
       <div className="pointer-events-none absolute inset-0 z-20 hidden items-center justify-center px-4 min-[768px]:flex min-[1024px]:hidden">
         <div className="mt-[3%] flex w-full max-w-[680px] flex-col items-center text-center">
           {" "}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="font-helvetica text-[clamp(3.5rem,8vw,5.5rem)] font-normal leading-[0.8] tracking-[-0.07em]"
-          >
-            Nadhira<span className="sr-only"> Rismawardah</span>
-          </motion.h1>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-            className="relative -mt-1"
-          >
-            <span className="absolute inset-x-[-2%] top-[48%] z-0 h-[45%] -rotate-1 bg-[#ffe44f]" />
-            <span aria-hidden="true" className="relative z-10 whitespace-nowrap font-condensed text-[clamp(2.8rem,7vw,5rem)] italic leading-none">
-              Rismawardah
-            </span>
-          </motion.div>
+          <h1 className="contents">
+            <motion.span
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              className="block font-helvetica text-[clamp(3.5rem,8vw,5.5rem)] font-normal leading-[0.8] tracking-[-0.07em]"
+            >
+              Nadhira
+            </motion.span>{" "}
+            <motion.span
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              className="relative -mt-1"
+            >
+              <span className="absolute inset-x-[-2%] top-[48%] z-0 h-[45%] -rotate-1 bg-[#ffe44f]" />
+              <span className="relative z-10 whitespace-nowrap font-condensed text-[clamp(2.8rem,7vw,5rem)] italic leading-none">
+                Rismawardah
+              </span>
+            </motion.span>
+          </h1>
           <motion.p
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}

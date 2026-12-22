@@ -45,19 +45,6 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
-  const handleNavigation = (id: string) => {
-    const section = document.getElementById(id);
-
-    if (section) {
-      section.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    }
-
-    setMenuOpen(false);
-  };
-
   return (
     <nav
       aria-label="Main navigation"
@@ -69,10 +56,11 @@ export default function Navbar() {
           const isActive = activeSection === item.id;
 
           return (
-            <button
+            <a
               key={item.id}
-              type="button"
-              onClick={() => handleNavigation(item.id)}
+              href={`#${item.id}`}
+              aria-current={isActive ? "location" : undefined}
+              onClick={() => setMenuOpen(false)}
               className={`whitespace-nowrap rounded-full px-4 py-2 text-sm transition-all ${
                 isActive
                   ? "bg-white text-black"
@@ -80,7 +68,7 @@ export default function Navbar() {
               }`}
             >
               {item.label}
-            </button>
+            </a>
           );
         })}
       </div>
@@ -119,10 +107,11 @@ export default function Navbar() {
               const isActive = activeSection === item.id;
 
               return (
-                <button
+                <a
                   key={item.id}
-                  type="button"
-                  onClick={() => handleNavigation(item.id)}
+                  href={`#${item.id}`}
+                  aria-current={isActive ? "location" : undefined}
+                  onClick={() => setMenuOpen(false)}
                   className={`whitespace-nowrap rounded-2xl px-4 py-3 text-left text-sm transition-all ${
                     isActive
                       ? "bg-black text-white"
@@ -130,7 +119,7 @@ export default function Navbar() {
                   }`}
                 >
                   {item.label}
-                </button>
+                </a>
               );
             })}
           </div>
